@@ -1,0 +1,191 @@
+[
+  {
+    "id": "case_gallbladder_ruq",
+    "title": "Acute Cholecystitis: LFT Biomarkers + RUQ Ultrasound",
+    "recommended_scan": "Right Upper Quadrant (RUQ) Subcostal & Intercostal Sweep",
+    "abnormal_labs": [
+      {
+        "name": "AST (SGOT)",
+        "value": "45.00 U/L",
+        "status": "HIGH",
+        "clinical_note": "Mildly elevated hepatocellular enzyme suggesting hepatic parenchymal irritation or secondary biliary congestion."
+      },
+      {
+        "name": "ALT (SGPT)",
+        "value": "55.00 U/L",
+        "status": "HIGH",
+        "clinical_note": "Elevated liver-specific transaminase indicating hepatocellular injury alongside biliary tract stress."
+      },
+      {
+        "name": "AST : ALT Ratio",
+        "value": "2.50",
+        "status": "HIGH",
+        "clinical_note": "Ratio greater than 1.0 warrants careful evaluation of liver echotexture for steatosis, fibrosis, or cirrhosis during the RUQ sweep."
+      },
+      {
+        "name": "GGTP",
+        "value": "75.00 U/L",
+        "status": "HIGH",
+        "clinical_note": "Elevated gamma-glutamyl transferase confirms hepatobiliary origin of enzyme elevation and raises suspicion for cholestasis or biliary inflammation."
+      },
+      {
+        "name": "Alkaline Phosphatase (ALP)",
+        "value": "12.00 U/L",
+        "status": "LOW",
+        "clinical_note": "Unexpectedly low despite elevated GGTP and direct bilirubin; requires clinical correlation for lab artifact or underlying nutritional/zinc deficiency."
+      },
+      {
+        "name": "Bilirubin Total",
+        "value": "0.25 mg/dL",
+        "status": "LOW",
+        "clinical_note": "Reported total bilirubin is lower than the sum of direct and indirect fractions, indicating a probable assay discrepancy that must not delay biliary ultrasound."
+      },
+      {
+        "name": "Bilirubin Direct",
+        "value": "2.60 mg/dL",
+        "status": "HIGH",
+        "clinical_note": "Markedly elevated conjugated bilirubin points strongly to biliary obstruction or hepatobiliary inflammation; triggers immediate RUQ ultrasound."
+      },
+      {
+        "name": "Bilirubin Indirect",
+        "value": "1.90 mg/dL",
+        "status": "HIGH",
+        "clinical_note": "Elevated unconjugated bilirubin suggests concomitant hepatocellular dysfunction or increased bilirubin load."
+      },
+      {
+        "name": "Total Protein",
+        "value": "11.50 g/dL",
+        "status": "HIGH",
+        "clinical_note": "Marked hyperproteinemia driven by elevated globulin fraction; prompts assessment for chronic inflammatory liver disease."
+      },
+      {
+        "name": "Globulin",
+        "value": "7.00 g/dL",
+        "status": "HIGH",
+        "clinical_note": "Elevated globulin suggests chronic inflammation or immune-mediated hepatopathy."
+      },
+      {
+        "name": "A : G Ratio",
+        "value": "0.64",
+        "status": "LOW",
+        "clinical_note": "Reversed albumin-to-globulin ratio reflects chronic hepatic inflammation or systemic protein shift despite normal albumin."
+      }
+    ],
+    "nodes": [
+      {
+        "node_id": "node_1",
+        "state_name": "Initial Subcostal Probe Placement & Rib Shadow Workaround",
+        "visual_cue": "Dark acoustic shadows from costal ribs and bright scattering from air-filled bowel loops obscuring the gallbladder fundus.",
+        "expert_probe_adjustment": "Place a curvilinear or phased-array probe subcostally just right of the midline, instruct the patient to take and hold a deep breath to push the liver caudally, adjust depth, and fan through the liver parenchyma as a low-impedance acoustic window.",
+        "why_manuals_miss_this": "Textbooks depict static unobstructed windows; experienced clinicians combine timed deep inspiration with hepatic acoustic windowing to physically bypass rib shadows and bowel gas.",
+        "next_node_id": "node_2"
+      },
+      {
+        "node_id": "node_2",
+        "state_name": "Locating Main Lobar Fissure (Exclamation Point Sign) & Full-Axis Sweep",
+        "visual_cue": "Pear-shaped anechoic gallbladder adjacent to the IVC and portal triad; the hyperechoic Main Lobar Fissure links the gallbladder neck to the right portal vein (Exclamation Point sign).",
+        "expert_probe_adjustment": "Rotate and slide into a true long-axis view showing fundus, body, and neck, then tilt caudally and cranially (remembering tilting one way fans the opposite way) until the lumen disappears; next rotate 90 degrees with the marker to the patient's right and slide from fundus to cystic duct in short-axis.",
+        "why_manuals_miss_this": "Scanning a single static view misses stones tucked in the neck or Hartmann's pouch; veteran sonographers sweep completely past the vanishing margins in both orthogonal planes.",
+        "next_node_id": "node_3"
+      },
+      {
+        "node_id": "node_3",
+        "state_name": "Anterior Wall Measurement & Stone vs. Polyp Differentiation",
+        "visual_cue": "Sharply demarcated hyperechoic wall in normal fasting state, or thickened layered wall (double-wall sign: hypoechoic edema between two hyperechoic layers) with intraluminal echogenic foci.",
+        "expert_probe_adjustment": "Confirm fasting status to avoid misinterpreting postprandial contraction as wall thickening, measure the anterior wall perpendicular to the beam (<3 mm normal threshold), and reposition the patient into left lateral decubitus while watching for mobile hyperechoic stones with posterior acoustic shadowing versus fixed, non-shadowing polyps.",
+        "why_manuals_miss_this": "Posterior wall measurements suffer from acoustic enhancement artifacts, and non-fasted gallbladders mimic cholecystitis; dynamic patient rolling proves stone mobility.",
+        "next_node_id": "node_4"
+      },
+      {
+        "node_id": "node_4",
+        "state_name": "Common Bile Duct (Mickey Mouse Sign) & Sonographic Murphy's Sign",
+        "visual_cue": "Short-axis portal triad at the gallbladder neck and cystic duct resembling the Mickey Mouse sign (portal vein as head, common bile duct and hepatic artery as ears).",
+        "expert_probe_adjustment": "Follow the gallbladder neck and cystic duct medially toward the portal triad, apply color Doppler to separate the non-vascular common bile duct from the hepatic artery and portal vein to measure duct caliber, and apply firm, focal probe pressure directly over the visualized gallbladder fundus during inspiration to test for Sonographic Murphy's sign.",
+        "why_manuals_miss_this": "With elevated direct bilirubin and GGTP, excluding choledocholithiasis via CBD interrogation is critical, and true Sonographic Murphy's sign requires direct visual targeting rather than blind RUQ palpation.",
+        "next_node_id": null
+      }
+    ]
+  },
+  {
+    "id": "case_renal_hydronephrosis",
+    "title": "Obstructive Uropathy & Hydronephrosis: Renal Panel + Flank Ultrasound",
+    "recommended_scan": "Bilateral Renal Ultrasound with Bladder Volume and Ureteral Jet Assessment",
+    "abnormal_labs": [
+      {
+        "name": "Serum Creatinine",
+        "value": "Elevated above patient-specific reference range",
+        "status": "HIGH",
+        "clinical_note": "Reduced renal clearance or acute kidney injury may accompany urinary obstruction."
+      },
+      {
+        "name": "Blood Urea Nitrogen (BUN)",
+        "value": "Elevated above patient-specific reference range",
+        "status": "HIGH",
+        "clinical_note": "Elevated urea may support azotemia related to impaired urine flow or renal dysfunction."
+      }
+    ],
+    "nodes": [
+      {
+        "node_id": "node_1",
+        "state_name": "Right Kidney Morison's Pouch View",
+        "visual_cue": "Longitudinal right kidney beside the liver, with the renal pelvis or calyces appearing fluid-filled and the interface at Morison's pouch visible.",
+        "expert_probe_adjustment": "Use a coronal intercostal or posterior axillary approach with a curvilinear probe, angle through the liver to obtain a complete renal long axis, and assess for cortical thinning, hydronephrosis, and free fluid.",
+        "why_manuals_miss_this": "The liver provides an ideal acoustic window, but bowel gas and rib shadows require sliding, rotating, and full respiratory excursions to expose the collecting system.",
+        "next_node_id": "node_2"
+      },
+      {
+        "node_id": "node_2",
+        "state_name": "Left Kidney Splenorenal Window",
+        "visual_cue": "Longitudinal left kidney adjacent to the spleen, with hypoechoic or anechoic dilatation of the renal pelvis and calyces.",
+        "expert_probe_adjustment": "Scan coronal between the ribs with the patient supine or decubitus, use the spleen as a window, rotate to transverse views, and compare renal size and collecting-system dilatation side to side.",
+        "why_manuals_miss_this": "The left kidney is higher and more posterior than commonly expected, so an intercostal coronal sweep and patient repositioning are essential.",
+        "next_node_id": "node_3"
+      },
+      {
+        "node_id": "node_3",
+        "state_name": "Bladder Volume & Ureteral Jet Doppler Check",
+        "visual_cue": "Distensible bladder lumen for volume estimation and intermittent red or blue color Doppler bursts entering the bladder at both ureteric orifices.",
+        "expert_probe_adjustment": "Measure bladder height, width, and depth in orthogonal planes before and after voiding, calculate volume, and observe color Doppler at the ureteral jets for at least several minutes to compare sides.",
+        "why_manuals_miss_this": "Absence of a ureteral jet can be physiologic or obstructive, so side-to-side timing, patient hydration status, bladder filling, and repeat observation should guide interpretation.",
+        "next_node_id": null
+      }
+    ]
+  },
+  {
+    "id": "case_cardiac_pericardial",
+    "title": "Acute Dyspnea & Pericardial Effusion: Cardiac Biomarkers + Focused Echo",
+    "recommended_scan": "Focused Echocardiography: Subxiphoid and Parasternal Views",
+    "abnormal_labs": [
+      {
+        "name": "NT-proBNP",
+        "value": "Elevated above age-adjusted reference range",
+        "status": "HIGH",
+        "clinical_note": "Marked elevation may support myocardial stretch or heart failure as a contributor to dyspnea."
+      },
+      {
+        "name": "Troponin I",
+        "value": "Elevated or rising above the assay reference range",
+        "status": "HIGH",
+        "clinical_note": "Myocardial injury may coexist with or mimic a pericardial process and requires urgent clinical correlation."
+      }
+    ],
+    "nodes": [
+      {
+        "node_id": "node_1",
+        "state_name": "Subxiphoid Four-Chamber Window",
+        "visual_cue": "Four-chamber cardiac silhouette beneath the sternum, with an anechoic or complex pericardial fluid space surrounding the heart and possible chamber collapse.",
+        "expert_probe_adjustment": "Place the probe just below the xiphoid with the marker leftward, flatten the probe against the abdomen, aim toward the left shoulder, use liver as an acoustic window, and adjust depth to show all four chambers.",
+        "why_manuals_miss_this": "Air-filled lung and rib shadowing commonly obscure parasternal views, while an optimized subxiphoid approach uses liver and allows rapid effusion assessment.",
+        "next_node_id": "node_2"
+      },
+      {
+        "node_id": "node_2",
+        "state_name": "Parasternal Long-Axis Tamponade Check",
+        "visual_cue": "Long-axis left-ventricular outflow tract with an anterior or posterior pericardial effusion, septal motion changes, or right-atrial/right-ventricular diastolic collapse.",
+        "expert_probe_adjustment": "Place the probe left of the sternum in the 3rd to 5th intercostal space with marker toward the right shoulder, visualize the left ventricle and outflow tract, sweep to assess effusion distribution, and look for dynamic chamber collapse and plethoric IVC.",
+        "why_manuals_miss_this": "An effusion alone is not tamponade; clinicians must combine chamber collapse, respiratory inflow variation, hemodynamics, and sonographic signs in a clinically appropriate view.",
+        "next_node_id": null
+      }
+    ]
+  }
+]
